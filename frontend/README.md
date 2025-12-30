@@ -14,25 +14,3 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-
-
-## Running with backend API
-
-This project includes a small demo that calls the backend `Parts` API at `/api/parts`.
-
-Start the backend server (default on http://localhost:5161):
-
-```bash
-cd ../backend
-dotnet run
-```
-
-Then start the frontend dev server and open the URL Vite prints (e.g. http://localhost:5175):
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-You can set `VITE_API_BASE` in a `.env` file or your shell to override the backend URL (default: `http://localhost:5161`).
